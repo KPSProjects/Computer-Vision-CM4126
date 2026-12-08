@@ -1,4 +1,4 @@
-# Packages used by this coursework, pinned to the exact versions it was run with.
+# Packages used in this project, pinned to the exact versions it was run with.
 # Install with:  pip install -r requirements.txt
 --extra-index-url https://download.pytorch.org/whl/cu128
 torch==2.11.0+cu128
