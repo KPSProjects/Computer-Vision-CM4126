@@ -1,6 +1,7 @@
 # Detecting Lymph Node Metastases in PatchCamelyon
 
-CM4126 Computer Vision coursework, Robert Gordon University. Author: Kamil.
+CM4126 Computer Vision coursework, Robert Gordon University. Author: Kamil P Szynklewski
+Student Number : 2409931
 
 **Research question:** does ImageNet pre-training matter when labelled data is scarce? I train a small baseline CNN and ResNet50 (from random weights and from ImageNet weights) on 1%, 10% and 100% of the PatchCamelyon training set, and DenseNet121 on the full training set. I add stain augmentation and decision thresholds chosen on validation, look at Grad-CAM maps, and compare the results with Matsoukas et al. (CVPR 2022). Everything is in one notebook, `CM4126_PCam_Coursework.ipynb`, saved with all outputs.
 
@@ -12,19 +13,19 @@ PatchCamelyon (Veeling et al., 2018) has 327,680 colour patches of 96 x 96 pixel
 
 ## What is in the repository
 
-| File or folder | What it is |
-|---|---|
-| `CM4126_PCam_Coursework.ipynb` | The coursework notebook, saved with all outputs |
-| `app.py` | Streamlit demo (written by Section 4.8 of the notebook) |
-| `requirements.txt` | Pinned package versions |
-| `outputs/history_*.json` | Training history of each of the 11 models (loss, accuracy and AUC per epoch) |
-| `outputs/normalisation_stats.json` | Per-channel mean and standard deviation from the training set |
-| `outputs/all_results.csv` | Results table for all models, plus the paper's figures |
-| `outputs/demo_config.json` | Model and threshold used by the Streamlit demo |
-| `outputs/fig*.png` | All figures in the notebook |
+| File or folder                     | What it is                                                                          |
+| ---------------------------------- | ----------------------------------------------------------------------------------- |
+| `CM4126_PCam_Coursework.ipynb`     | The coursework notebook, saved with all outputs                                     |
+| `app.py`                           | Streamlit demo (written by Section 4.8 of the notebook)                             |
+| `requirements.txt`                 | Pinned package versions                                                             |
+| `outputs/history_*.json`           | Training history of each of the 11 models (loss, accuracy and AUC per epoch)        |
+| `outputs/normalisation_stats.json` | Per-channel mean and standard deviation from the training set                       |
+| `outputs/all_results.csv`          | Results table for all models, plus the paper's figures                              |
+| `outputs/demo_config.json`         | Model and threshold used by the Streamlit demo                                      |
+| `outputs/fig*.png`                 | All figures in the notebook                                                         |
 | `outputs/training_run_22nov.ipynb` | The notebook run in which the Section 4 models were trained, with every epoch's log |
-| `outputs/archive_22nov/` | Results and figures as first saved on 22 November, kept as a record |
-| `GENAI_DISCLOSURE.md` | Record of how generative AI was used across the project |
+| `outputs/archive_22nov/`           | Results and figures as first saved on 22 November, kept as a record                 |
+| `GENAI_DISCLOSURE.md`              | Record of how generative AI was used across the project                             |
 
 **Not in the repository:** the dataset (downloaded by the notebook), the trained model weights (see below) and the `outputs/background_share_*.npy` cache files (the notebook rebuilds them if they are missing).
 
@@ -87,7 +88,7 @@ I used generative AI (Claude, by Anthropic) throughout this coursework as an AI 
 
 ## Main references
 
-- Matsoukas, C. et al. (2022). What Makes Transfer Learning Work for Medical Images: Feature Reuse and Other Factors. *CVPR*.
-- Veeling, B.S. et al. (2018). Rotation Equivariant CNNs for Digital Pathology. *MICCAI*. (PatchCamelyon)
+- Matsoukas, C. et al. (2022). What Makes Transfer Learning Work for Medical Images: Feature Reuse and Other Factors. _CVPR_.
+- Veeling, B.S. et al. (2018). Rotation Equivariant CNNs for Digital Pathology. _MICCAI_. (PatchCamelyon)
 
 The full reference list is at the end of the notebook.
