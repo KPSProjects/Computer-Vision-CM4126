@@ -81,7 +81,7 @@ Section 5 of the notebook discusses these in full.
 
 ## Use of generative AI
 
-I used generative AI (Claude, by Anthropic) throughout this coursework as an AI coding agent and writing assistant: for planning and research, writing and debugging the notebook code and the Streamlit app, drafting and editing the notebook's text, checking references, preparing presentation notes, and four review passes before submission. The experiments ran on my own laptop, and I reviewed and approved the work in stages. `GENAI_DISCLOSURE.md` records how AI was used. My formal declaration is submitted using the RGU GenAI declaration form.
+I used generative AI (Claude, by Anthropic) throughout this coursework as an AI coding agent and writing assistant: for planning and research, writing and debugging the notebook code and the Streamlit app, drafting and editing the notebook's text, checking references, and preparing presentation notes. The experiments ran on my own laptop, and I reviewed and approved the work in stages. `GENAI_DISCLOSURE.md` records how AI was used. My formal declaration is submitted using the RGU GenAI declaration form.
 
 ## Main references
 
