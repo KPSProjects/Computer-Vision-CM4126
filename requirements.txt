@@ -1,0 +1,15 @@
+# Packages used by this coursework, pinned to the exact versions it was run with.
+# Install with:  pip install -r requirements.txt
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+numpy==2.5.4
+pandas==3.1.1
+matplotlib==3.11.2
+scipy==1.18.1
+scikit-learn==1.9.1
+h5py==3.16.0
+tqdm==4.70.1
+ipykernel==7.4.0
+ipywidgets==8.1.9
+streamlit==1.67.0

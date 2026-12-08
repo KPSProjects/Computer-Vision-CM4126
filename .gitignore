@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments (rebuilt from requirements.txt)
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset (about 8 GB, the notebook downloads it)
+data/
+*.h5
+*.h5.gz
+
+# Model checkpoints (about 700 MB, published as checkpoints.zip on the Releases page)
+outputs/checkpoints/
+*.pt
+*.pth
+*.ckpt
+checkpoints.zip
+
+# Generated caches (the notebook rebuilds them if missing)
+outputs/background_share_*.npy
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local AI working files, backups and private notes (not part of the submission)
+.claude/
+Claude outputs/
+MY_NOTES.md
+
+# Presentation slides (presented in the lab, not part of the repository)
+*.pptx
+
+# Temporary files
+*.tmp
+*.part
+*.log
+
+# Submission link file (uploaded to Moodle separately, not part of the repository)
+CM4126_GitHub_Link.txt

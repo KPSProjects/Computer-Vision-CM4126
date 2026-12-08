@@ -1,0 +1,7 @@
+{
+  "label": "ResNet50 from ImageNet",
+  "checkpoint": "outputs/checkpoints/resnet50_imagenet_100.pt",
+  "arch": "resnet50",
+  "stain_wrapper": false,
+  "threshold": 0.14608724415302277
+}
