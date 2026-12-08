@@ -8,6 +8,8 @@ CM4126 Computer Vision coursework, Robert Gordon University. Author: Kamil.
 
 PatchCamelyon (Veeling et al., 2018) has 327,680 colour patches of 96 x 96 pixels, cut from scans of lymph node sections in the Camelyon16 challenge. A patch is labelled tumour if its centre 32 x 32 region contains at least one tumour pixel. The official split is 262,144 training, 32,768 validation and 32,768 test patches, and no slide appears in more than one split. The notebook downloads the data from Zenodo (about 8 GB) and checks the six image and label archives against their MD5 checksums before unzipping them.
 
+**Dataset source:** https://zenodo.org/records/2546921 (PatchCamelyon, Zenodo record 2546921). I downloaded it on 8 November 2026.
+
 ## What is in the repository
 
 | File or folder | What it is |
